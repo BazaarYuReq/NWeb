@@ -1,65 +1,39 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.js file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div className="flex flex-col bg-white w-[100vw] h-[100vh] sm:flex-col-reverse md:">
+      <div className="w-[50vw] h-[100%] flex items-start justify-center gap-[20px] text-purple-500 flex-col px-[100px] sm:w-[100vw] sm:justify-center">
+        <h1 className="text-purple-500">Hi, I'm Sagar</h1>
+        <p>
+          I'm a full stack developer (React.js & Node.js) with a focus on
+          creating (and occasionally designing) exceptional digital experiences
+          that are fast, accessible, visually appealing, and responsive. Even
+          though I have been creating web applications for over 7 years, I still
+          love it as if it was something new.
+        </p>
+        <p className="text-purple-500 flex flex-row">
+          <img
+            className="w-[20px] justify-center items-center flex"
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTactHqJSMEf8XresguZxI96B8z-Iom2bQo0jgw-vV6UIgOTwD"
+            alt="e"
+          />
+          Ahmedabad, India
+        </p>
+        <p className="text-purple-500 flex flex-row">
+          <img
+            className="w-[20px]"
+            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAMAAABHPGVmAAAAM1BMVEX///8A4QAA5AGF854A6k/z/fSh9rOC85yM9KQA61YA5RCZ9a1r8o1385Ty/fMA5Rim97f++GgNAAAAiUlEQVRoge3VWQrDMAxF0ejZzthp/6stTaCt9f9CKfds4CKE7GEAAAAAAAD4ca1UhWppxsamOGi0NS7xcTU1tvjmmeWmLiLLXkr0Jkekpkh1RJQickQic0TyJHdH5JSdTClSHJF2xp2ki39YGv3bZTnF3fh+hV1zvLR5WbUus/M/AQAAAAAAf+8JQUMCCGORpHcAAAAASUVORK5CYII="
+            alt="w"
+          />
+          Available for new projects
+        </p>
+      </div>
+      <div className="flex justify-center items-center items-center w-[50vw] h-[100vh]">
+        <img
+          src="https://portfolio-rust-eight-16.vercel.app/profile.jpg"
+          alt="pfp"
+          className="w-[550px], h-[550px] "
+        ></img>
+      </div>
     </div>
   );
 }
